@@ -1,0 +1,14 @@
+# Dataset - downloaded by the notebook, never committed
+images/
+*.csv
+!results/*.csv
+
+# Model weights
+*.keras
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
